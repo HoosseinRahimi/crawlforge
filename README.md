@@ -93,3 +93,7 @@ Benchmark numbers are intentionally omitted until a real run is recorded.
 ## Known limitations and roadmap
 
 Application-layer DNS checks cannot replace a production egress firewall. Binary document extraction, authenticated sessions, JavaScript action scripting, and durable object storage are not included in v1. Future work includes a dedicated egress proxy, richer crawl scheduling, object-store bodies, per-tenant dashboards, and additional LLM adapters.
+
+## License
+
+[MIT](LICENSE)
